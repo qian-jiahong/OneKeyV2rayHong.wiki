@@ -1,5 +1,3 @@
-# 如何选择 V2Ray 方案
-
 ![](how-to-choose-a-v2ray-plan.png)
 
 ## 想参与修改本图？
